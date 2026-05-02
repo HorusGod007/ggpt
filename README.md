@@ -18,13 +18,13 @@ $ ggpt -m claude-opus-4-7 -f auth.py "find security issues"
 ## Install
 
 ```bash
-npm install -g ggpt
+npm install -g g0i-cli
 ```
 
 Or use npx without installing:
 
 ```bash
-npx ggpt "your prompt"
+npx g0i-cli "your prompt"
 ```
 
 ## Setup

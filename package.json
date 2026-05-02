@@ -1,10 +1,11 @@
 {
-  "name": "ggpt",
+  "name": "g0i-cli",
   "version": "0.1.0",
   "description": "Fast terminal LLM with file + pipe input. Defaults to g0i (OpenAI/Anthropic-compatible gateway, 470+ models). Works with any OpenAI-compatible endpoint.",
   "type": "module",
   "bin": {
-    "ggpt": "./dist/index.js"
+    "ggpt": "./dist/index.js",
+    "g0i": "./dist/index.js"
   },
   "main": "./dist/index.js",
   "scripts": {
