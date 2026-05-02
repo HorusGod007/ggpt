@@ -1,0 +1,52 @@
+{
+  "name": "ggpt",
+  "version": "0.1.0",
+  "description": "Fast terminal LLM with file + pipe input. Defaults to g0i (OpenAI/Anthropic-compatible gateway, 470+ models). Works with any OpenAI-compatible endpoint.",
+  "type": "module",
+  "bin": {
+    "ggpt": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "node --import tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "llm",
+    "ai",
+    "cli",
+    "terminal",
+    "openai",
+    "claude",
+    "gpt",
+    "g0i",
+    "shell",
+    "developer-tools"
+  ],
+  "author": "HorusGod007",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "openai": "^4.65.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HorusGod007/ggpt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HorusGod007/ggpt/issues"
+  },
+  "homepage": "https://github.com/HorusGod007/ggpt#readme"
+}
